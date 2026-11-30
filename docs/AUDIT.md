@@ -1,5 +1,25 @@
 # 지식 원문 정합성 진단
 
+## L. 2026-11-30 다이제스트 원문 보완
+
+### L-01 · Android의 서비스 실행과 콘텐츠 접근 역할
+
+- **발견일** 2026-11-30, 다이제스트 2026-11-30-0723 채점
+- **위치** `knowledge/platform/android.md` AND-001
+- **현재** `Service`를 백그라운드 작업으로 설명하고, 콘텐츠 제공자의 예로 `ContentResolver`를 듦.
+- **문제** 서비스가 별도 스레드를 제공한다고 읽힐 수 있다. `ContentResolver`는 앱에서 제공자에게 요청을 보내는 접근 API다.
+- **제안** 서비스는 화면과 별도의 수명 주기를 갖고 기본적으로 앱의 메인 스레드에서 실행된다고 설명한다. 화면을 벗어난 재생은 알림을 표시하는 미디어 재생용 포그라운드 서비스로 설명하고, 시스템의 미디어 제공자와 이에 접근하는 `ContentResolver`의 역할을 구분한다. [서비스 개요](https://developer.android.com/develop/background-work/services), [백그라운드 재생](https://developer.android.com/media/media3/session/background-playback), [콘텐츠 제공자 개요](https://developer.android.com/guide/topics/providers/content-provider-basics)
+- **승인** [ ]
+
+### L-02 · Kotlin의 오버라이드 허용 조건과 오버로드 선택 기준
+
+- **발견일** 2026-11-30, 다이제스트 2026-11-30-0723 채점
+- **위치** `knowledge/cs/design.md` DSG-001
+- **현재** 오버라이드가 가능한 상위 인터페이스 또는 클래스 함수를 `open` 등으로 명시한다고 설명하고, 오버로딩은 서로 다른 서명으로 설명함.
+- **근거** Kotlin의 일반 인터페이스 멤버는 별도의 `open` 없이 구현하거나 재정의할 수 있다. 이번 답변은 실제 객체 타입을 기준으로 구현이 선택된다는 예를 보탰지만, 반환 타입을 오버로드 서명의 구분 기준에 포함했다.
+- **제안** 클래스 멤버의 재정의 허용 조건과 인터페이스 멤버를 구분한다. 상위 타입 변수에 담긴 실제 하위 객체의 구현이 실행된다는 예를 추가하고, 같은 이름과 매개변수 목록의 일반 함수를 반환 타입만 달리해 오버로드할 수 없음을 명시한다. [Kotlin 상속](https://kotlinlang.org/docs/inheritance.html), [Kotlin 함수 서명](https://kotlinlang.org/spec/declarations.html#function-signature), [Kotlin 오버로드 결정](https://kotlinlang.org/spec/overload-resolution.html)
+- **승인** [ ]
+
 ## K. 2026-10-07 다이제스트 원문 보완
 
 ### K-01 · Modifier의 그리기 결과와 클릭 영역 구분

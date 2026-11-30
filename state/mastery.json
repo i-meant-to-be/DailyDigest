@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-06",
+  "updated_at": "2026-11-30",
   "questions": {
     "ALG-001": {
       "subject": "cs/algorithms",
@@ -735,16 +735,22 @@
       "title": "오버라이드와 오버로딩의 차이는 무엇인가요?",
       "answered": true,
       "status": "shaky",
-      "attempts": 1,
-      "streak": 1,
-      "last_asked": "2026-10-05",
-      "last_graded": "2026-10-05",
-      "last_score": 4,
-      "gaps": [],
+      "attempts": 2,
+      "streak": 0,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "반환 타입만 다른 일반 함수를 오버로드로 구분할 수 있다고 오해함 — 몰라서 틀림"
+      ],
       "history": [
         {
           "date": "2026-10-05",
           "score": 4
+        },
+        {
+          "date": "2026-11-30",
+          "score": 3
         }
       ]
     },
@@ -1764,19 +1770,23 @@
       "title": "Android의 4대 컴포넌트란 무엇인가요?",
       "answered": true,
       "status": "shaky",
-      "attempts": 1,
+      "attempts": 2,
       "streak": 0,
-      "last_asked": "2026-09-04",
-      "last_graded": "2026-09-04",
-      "last_score": 2,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
       "gaps": [
-        "Service를 기억하지 못해 4대 컴포넌트를 완성하지 못함",
-        "Broadcast Receiver의 정확한 이름을 Event Receiver로 잘못 말함"
+        "콘텐츠 제공자가 관리하는 URI 기반 데이터 접근을 일반적인 콘텐츠 접근과 혼동함 — 몰라서 틀림",
+        "서비스와 코루틴의 역할은 구분했으나 화면에 묶인 코루틴의 취소 시점과 재생 서비스의 수명 차이를 설명하지 못함 — 알지만 설명하지 못함"
       ],
       "history": [
         {
           "date": "2026-09-04",
           "score": 2
+        },
+        {
+          "date": "2026-11-30",
+          "score": 3
         }
       ]
     },
@@ -2346,14 +2356,21 @@
       "difficulty": "실무",
       "title": "`LaunchedEffect`의 키는 왜 중요한가요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 2,
+      "gaps": [
+        "진행 중인 코루틴이 이전 UI 상태를 캡처하는 경우와 유지된 상태 참조에서 완료 시 최신 값을 다시 읽는 경우를 구분하지 못함 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 2
+        }
+      ]
     },
     "CMP-008": {
       "subject": "platform/compose",
@@ -2796,14 +2813,22 @@
       "difficulty": "심화",
       "title": "같은 타입의 의존성을 여러 개 제공해야 할 때는 어떻게 하나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "wrong",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 1,
+      "gaps": [
+        "같은 타입의 바인딩을 한정자로 구분하고 주입 지점에서 대응시키는 방식을 모름 — 몰라서 틀림",
+        "주입할 바인딩의 식별을 런타임 요청 분기 및 인스턴스 재사용 범위와 혼동함 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 1
+        }
+      ]
     },
     "SEC-001": {
       "subject": "platform/security",
@@ -2941,15 +2966,15 @@
       "title": "AES-GCM에서 IV를 매번 새로 만들어야 하는 이유는 무엇인가요?",
       "answered": false,
       "status": "wrong",
-      "attempts": 3,
+      "attempts": 4,
       "streak": 0,
-      "last_asked": "2026-11-03",
-      "last_graded": "2026-11-06",
-      "last_score": 0,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 1,
       "gaps": [
-        "IV를 비밀로 숨겨야 하고 공개되면 키를 유추할 수 있다고 오해함 — 몰라서 틀림",
-        "동일 키의 매 암호화마다 IV가 고유해야 함을 키마다 다른 IV라는 조건으로 혼동함 — 몰라서 틀림",
-        "동일 키·IV 재사용에 따른 평문 관계 노출과 인증 위조를 설명하지 못함 — 몰라서 틀림"
+        "IV 고유성 범위를 서로 다른 키 사이로 혼동함 — 몰라서 틀림",
+        "IV가 공개 가능한 복호화 입력임을 모름 — 몰라서 틀림",
+        "동일 키·IV 반복 시 기밀성과 인증이 각각 약해지는 이유를 모름 — 몰라서 틀림"
       ],
       "history": [
         {
@@ -2963,6 +2988,10 @@
         {
           "date": "2026-11-06",
           "score": 0
+        },
+        {
+          "date": "2026-11-30",
+          "score": 1
         }
       ]
     },
@@ -3881,6 +3910,28 @@
         {
           "date": "2026-11-06",
           "score": 2
+        }
+      ]
+    },
+    "DS-019": {
+      "subject": "cs/data-structures",
+      "difficulty": "실무",
+      "title": "유니온 파인드에서 집합을 표현하고 조회·병합하는 방법과 두 가지 최적화를 설명해 주세요.",
+      "answered": false,
+      "status": "wrong",
+      "attempts": 1,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": "2026-11-30",
+      "last_score": 0,
+      "gaps": [
+        "부모 배열과 루트로 서로소 집합을 표현하고 조회·병합하는 방법을 모름 — 몰라서 틀림",
+        "경로 압축과 크기·랭크 기반 병합이 트리 깊이에 미치는 영향을 모름 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 0
         }
       ]
     }
