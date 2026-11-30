@@ -7,14 +7,22 @@
       "difficulty": "기초",
       "title": "시간 복잡도와 공간 복잡도는 무엇이며 빅오 표기는 무엇을 생략하나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "wrong",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 1,
+      "gaps": [
+        "회차마다 달라지는 내부 반복 횟수를 등비수열로 합산하지 못함",
+        "최대 배열 길이를 마지막 i 값 대신 외부 반복 횟수로 계산함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 1
+        }
+      ]
     },
     "ALG-002": {
       "subject": "cs/algorithms",
@@ -62,14 +70,21 @@
       "difficulty": "실무",
       "title": "정렬의 안정성이란 무엇이고 언제 중요해지나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "마지막 안정 정렬이 동점 구간의 기존 이름순을 보존한다는 근거를 빠뜨림"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "ALG-005": {
       "subject": "cs/algorithms",
@@ -272,14 +287,21 @@
       "difficulty": "기초",
       "title": "배열과 연결 리스트는 각각 어떤 연산에서 유리하고 불리한가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "인덱스만 주어졌을 때 연결 리스트의 삽입 비용에 대상 노드 탐색을 누락함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "DS-002": {
       "subject": "cs/data-structures",
@@ -314,14 +336,22 @@
       "difficulty": "실무",
       "title": "해시 테이블은 어떻게 동작하며 충돌은 어떻게 처리하나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 2,
+      "gaps": [
+        "충돌 후 선형 탐사의 인덱스 이동을 답변에서 빠뜨림",
+        "기대 조회 비용이 상수에 가까워지는 조건으로 해시 분산과 적재율을 설명하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 2
+        }
+      ]
     },
     "DS-005": {
       "subject": "cs/data-structures",
@@ -961,28 +991,43 @@
       "difficulty": "실무",
       "title": "DNS 조회는 어떤 순서로 이루어지나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 2,
+      "gaps": [
+        "주소 변경 후 이전 A 레코드가 TTL 동안 DNS 캐시에 남는 원리를 설명하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 2
+        }
+      ]
     },
     "NET-007": {
       "subject": "cs/network",
       "difficulty": "실무",
       "title": "TLS 핸드셰이크 과정과 인증서 검증은 어떻게 이루어지나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 2,
+      "gaps": [
+        "서버 인증서 검증 시점을 TLS 핸드셰이크 이후의 업무 응답 검증으로 이해함",
+        "세션 키 합의를 기밀성·무결성 보호 대신 접속 허용 명단으로 해석함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 2
+        }
+      ]
     },
     "NET-008": {
       "subject": "cs/network",
@@ -1134,42 +1179,62 @@
       "difficulty": "기초",
       "title": "CPU 스케줄링 알고리즘에는 어떤 것들이 있고 각각 언제 유리한가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "평균 대기 시간을 프로세스 수 대신 CPU 실행 구간 수로 나눔"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "OS-005": {
       "subject": "cs/os",
       "difficulty": "실무",
       "title": "교착 상태의 발생 조건 네 가지와 해결 방법은 무엇인가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 2,
+      "gaps": [
+        "락의 상호 배제와 스레드 간 순환 대기를 경쟁 자체와 구분하지 못함",
+        "락의 비선점을 대기 시간 제한과 혼동함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 2
+        }
+      ]
     },
     "OS-006": {
       "subject": "cs/os",
       "difficulty": "실무",
       "title": "뮤텍스와 세마포어의 차이는 무엇인가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
-      "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
+      "status": "shaky",
+      "attempts": 1,
+      "streak": 1,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 4,
       "gaps": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 4
+        }
+      ]
     },
     "OS-007": {
       "subject": "cs/os",
@@ -1426,14 +1491,21 @@
       "difficulty": "실무",
       "title": "`by` 키워드란 무엇인가요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "생성자로 주어진 객체로 호출을 전달하는 동작을 상속으로 대체해 기존 계약을 잃음"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "JK-003": {
       "subject": "lang/java-kotlin",
@@ -1531,14 +1603,19 @@
       "difficulty": "실무",
       "title": "`data class` 사용 시 주의할 점은 무엇인가요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
-      "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
+      "status": "shaky",
+      "attempts": 1,
+      "streak": 1,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 4,
       "gaps": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 4
+        }
+      ]
     },
     "JK-007": {
       "subject": "lang/java-kotlin",
@@ -1643,14 +1720,21 @@
       "difficulty": "기초",
       "title": "람다 함수란 무엇인가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "이미 전달된 람다를 반복 호출하는 동작을 호출마다 함수를 새로 전달하는 것으로 설명함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "JK-015": {
       "subject": "lang/java-kotlin",
@@ -1957,14 +2041,19 @@
       "difficulty": "기초",
       "title": "UDF(Unidirectional Data Flow)란 무엇인가요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
-      "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
+      "status": "shaky",
+      "attempts": 1,
+      "streak": 1,
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 4,
       "gaps": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 4
+        }
+      ]
     },
     "AND-011": {
       "subject": "platform/android",
@@ -2151,14 +2240,21 @@
       "difficulty": "실무",
       "title": "ANR은 어떤 조건에서 발생하며 어떻게 예방하나요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
+      "last_score": 3,
+      "gaps": [
+        "즉시 화면이 갱신되지 않는 현상과 입력 응답 제한 시간을 넘겨 생기는 ANR을 구분하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "score": 3
+        }
+      ]
     },
     "AND-024": {
       "subject": "platform/android",
@@ -3871,18 +3967,21 @@
       "title": "구성 변경과 프로세스 종료에서 상태 복구는 어떻게 다르며, 입력 중인 값과 저장을 완료한 데이터는 각각 어떻게 보존하나요?",
       "answered": false,
       "status": "shaky",
-      "attempts": 1,
+      "attempts": 2,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": "2026-10-06",
+      "last_asked": "2026-11-30",
+      "last_graded": "2026-11-30",
       "last_score": 2,
       "gaps": [
-        "시스템의 화면 복구 상태를 앱의 디스크 백업·수동 복원으로 오해함 — 몰라서 틀림",
-        "입력 중 상태 복구와 저장 완료 데이터의 영구 저장·재조회 책임을 구분하지 못함 — 몰라서 틀림"
+        "시스템 복원용 임시 화면 상태와 영속 데이터의 보존 방식을 구분하지 못함"
       ],
       "history": [
         {
           "date": "2026-10-06",
+          "score": 2
+        },
+        {
+          "date": "2026-11-30",
           "score": 2
         }
       ]

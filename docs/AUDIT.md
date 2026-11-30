@@ -1,5 +1,23 @@
 # 지식 원문 정합성 진단
 
+## M. 2026-11-30 펄어비스 필기 대비 다이제스트 원문 보완
+
+### M-01 · Kotlin 데이터 클래스의 기본 동등성 비교 범위
+
+- **발견일** 2026-11-30, 다이제스트 2026-11-30-1718 출제
+- **위치** `knowledge/lang/java-kotlin.md` JK-006
+- **문제** 기본 동등성 비교가 모든 인스턴스 변수를 비교한다고 설명한다. 자동 생성된 `equals()`와 `hashCode()`는 주 생성자에 선언한 프로퍼티를 기준으로 동작한다.
+- **제안** 클래스 본문에만 선언한 프로퍼티는 기본 비교에서 제외된다는 점을 명시하고, 주문 ID만으로 동등성을 정의할 경우 `equals()`와 `hashCode()`에 같은 기준을 적용한다고 설명한다. [Kotlin 데이터 클래스 공식 문서](https://kotlinlang.org/docs/data-classes.html#properties-declared-in-the-class-body)
+- **승인** [ ]
+
+### M-02 · Kotlin 인터페이스 위임과 직접 구현의 우선순위
+
+- **발견일** 2026-11-30, 다이제스트 2026-11-30-1718 채점
+- **위치** `knowledge/lang/java-kotlin.md` JK-002
+- **근거** 원문은 인터페이스 전체를 위임한다고 설명한다. 사용자 답변은 위임 클래스에서 직접 재정의한 `id()`가 먼저 선택되고, 직접 구현하지 않은 `send()`는 위임 객체로 전달된다는 점을 짚었다.
+- **제안** 상위 타입 목록의 `: Interface by delegate`와 프로퍼티 위임을 구분하고, 인터페이스 멤버를 직접 재정의하면 그 구현이 위임 클래스에 들어온 해당 호출을 처리한다고 보충한다. [Kotlin 인터페이스 위임](https://kotlinlang.org/docs/delegation.html#overriding-a-member-of-an-interface-implemented-by-delegation)
+- **승인** [ ]
+
 ## L. 2026-11-30 다이제스트 원문 보완
 
 ### L-01 · Android의 서비스 실행과 콘텐츠 접근 역할
