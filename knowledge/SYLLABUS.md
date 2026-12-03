@@ -295,7 +295,7 @@
 - [x] `docs/CONSTITUTION.md`부터 시작하는 문서 권위 순서를 정한 이유는 무엇인가 — HIL-008
 - [x] 에이전트 기반 개발에서 아키텍처 계약이 실제로 지켜지는지 어떻게 검증했는가 — HIL-009
 - [x] 이 프로젝트에서 가장 후회하는 결정과 가장 잘한 결정은 무엇인가 — HIL-010
-- [ ] Feature `impl` 간 직접 의존을 금지하고 다른 Feature의 `api`만 참조하게 한 이유는 무엇인가
+- [x] Feature `impl` 간 직접 의존을 금지하고 다른 Feature의 `api`만 참조하게 한 이유는 무엇인가 — HIL-011
 - [ ] `catalog:annotations`와 `catalog:processor`를 별도 모듈로 분리한 이유는 무엇인가
 - [ ] `app`이 `data`에 의존하는 예외를 컴파일 타임에 강제하려면 어떻게 해야 하는가
 - [ ] 공통 build 설정을 `subprojects {}` 대신 Convention Plugin으로 두면 무엇이 달라지는가
