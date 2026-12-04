@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "questions": {
     "ALG-001": {
       "subject": "cs/algorithms",
@@ -1327,20 +1327,24 @@
       "difficulty": "기초",
       "title": "사용자 모드와 커널 모드는 왜 나뉘어 있고, 시스템 콜은 어떻게 동작하나요?",
       "answered": false,
-      "status": "wrong",
-      "attempts": 1,
+      "status": "shaky",
+      "attempts": 2,
       "streak": 0,
-      "last_asked": "2026-11-30",
-      "last_graded": "2026-12-01",
-      "last_score": 1,
+      "last_asked": "2026-12-04",
+      "last_graded": "2026-12-04",
+      "last_score": 2,
       "gaps": [
-        "사용자 모드에서 금지되는 특권 명령(직접 하드웨어 접근·커널 메모리 및 페이지 테이블 조작)과 일반 사용자 메모리 쓰기를 구분하지 못함 — 몰라서 틀림",
-        "시스템 콜의 실제 실행 흐름(래퍼 호출 → 트랩·모드 전환 → 시스템 콜 테이블 분기 → 권한 검증·I/O·사용자 버퍼 복사 → 복귀)을 모르고 ContentProvider·바이트코드로 혼동함 — 몰라서 틀림"
+        "시스템 콜의 커널 모드 진입과 파일 읽기 가능 여부 확인 순서를 뒤집음 — 몰라서 틀림",
+        "호출자가 전달한 버퍼에 데이터를 쓰고 읽은 바이트 수를 반환하는 규약을 주소 반환과 혼동함 — 몰라서 틀림"
       ],
       "history": [
         {
           "date": "2026-12-01",
           "score": 1
+        },
+        {
+          "date": "2026-12-04",
+          "score": 2
         }
       ]
     },
@@ -1967,15 +1971,16 @@
       "difficulty": "기초",
       "title": "`Activity`와 `Fragment`의 차이는 무엇인가요?",
       "answered": true,
-      "status": "shaky",
-      "attempts": 2,
+      "status": "wrong",
+      "attempts": 3,
       "streak": 0,
-      "last_asked": "2026-09-09",
-      "last_graded": "2026-09-09",
-      "last_score": 2,
+      "last_asked": "2026-12-04",
+      "last_graded": "2026-12-04",
+      "last_score": 1,
       "gaps": [
-        "Fragment를 작은 공용 UI로 일반화하고 FragmentManager가 관리하는 자체·뷰 생명주기를 설명하지 못함 — 몰라서 틀림",
-        "단일 Activity에 여러 Fragment를 두는 구성을 고르는 판단 기준을 여전히 말하지 못함 — 알지만 설명하지 못함"
+        "같은 창과 탐색 흐름을 공유하는지에 따라 단일 Activity 구성을 판단하지 못함 — 알지만 설명하지 못함",
+        "호스트와 Fragment 생명주기 관리 주체의 역할을 구분하지 못함 — 알지만 설명하지 못함",
+        "Fragment 인스턴스와 뷰의 생명주기를 구분하지 못해 뷰 참조 정리 시점을 잘못 잡음 — 몰라서 틀림"
       ],
       "history": [
         {
@@ -1985,6 +1990,10 @@
         {
           "date": "2026-09-09",
           "score": 2
+        },
+        {
+          "date": "2026-12-04",
+          "score": 1
         }
       ]
     },
@@ -2625,14 +2634,22 @@
       "difficulty": "실무",
       "title": "`derivedStateOf`는 언제 사용하나요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-12-04",
+      "last_graded": "2026-12-04",
+      "last_score": 2,
+      "gaps": [
+        "입력이 여러 번 바뀌어도 결과가 같으면 해당 결과 때문에 재구성할 필요가 없다는 선택 기준을 설명하지 못함 — 알지만 설명하지 못함",
+        "문자열 연결에서 결과 갱신을 줄일 이득과 의존성 추적 비용을 비교하지 못함 — 알지만 설명하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "score": 2
+        }
+      ]
     },
     "CMP-011": {
       "subject": "platform/compose",
@@ -3066,14 +3083,21 @@
       "difficulty": "심화",
       "title": "하드웨어 기반 키 저장(TEE, StrongBox)은 소프트웨어 구현과 무엇이 다른가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "wrong",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-12-04",
+      "last_graded": "2026-12-04",
+      "last_score": 0,
+      "gaps": [
+        "소프트웨어·TEE·StrongBox에서 키 원본과 암호 연산을 보호하는 경계를 모름 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "score": 0
+        }
+      ]
     },
     "SEC-003": {
       "subject": "platform/security",
@@ -4142,20 +4166,25 @@
       "difficulty": "실무",
       "title": "유니온 파인드에서 집합을 표현하고 조회·병합하는 방법과 두 가지 최적화를 설명해 주세요.",
       "answered": false,
-      "status": "wrong",
-      "attempts": 1,
+      "status": "shaky",
+      "attempts": 2,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": "2026-11-30",
-      "last_score": 0,
+      "last_asked": "2026-12-04",
+      "last_graded": "2026-12-04",
+      "last_score": 2,
       "gaps": [
-        "부모 배열과 루트로 서로소 집합을 표현하고 조회·병합하는 방법을 모름 — 몰라서 틀림",
-        "경로 압축과 크기·랭크 기반 병합이 트리 깊이에 미치는 영향을 모름 — 몰라서 틀림"
+        "부모 배열에서 루트를 찾고 한쪽 루트의 부모만 바꿔 합치는 구현이 불명확함 — 알지만 설명하지 못함",
+        "경로 압축에서 방문한 노드를 루트에 직접 연결하는 갱신을 설명하지 못함 — 알지만 설명하지 못함",
+        "크기·랭크 기준으로 어느 루트를 밑에 붙이는지 설명하지 못함 — 몰라서 틀림"
       ],
       "history": [
         {
           "date": "2026-11-30",
           "score": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 2
         }
       ]
     },
@@ -4178,6 +4207,28 @@
         {
           "date": "2026-12-03",
           "score": 2
+        }
+      ]
+    },
+    "CPP-013": {
+      "subject": "lang/c-cpp",
+      "difficulty": "실무",
+      "title": "힙 메모리를 소유하는 C++ 객체의 복사 생성과 이동 생성은 어떻게 다르며, 이동 후 원본은 어떤 상태여야 하나요?",
+      "answered": false,
+      "status": "wrong",
+      "attempts": 1,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": "2026-12-04",
+      "last_score": 0,
+      "gaps": [
+        "복사 생성과 이동 생성에서 버퍼 소유권이 어떻게 달라지는지 모름 — 몰라서 틀림",
+        "이동 생성자의 rvalue 참조와 이동 후 원본의 유효 상태를 모름 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "score": 0
         }
       ]
     }
