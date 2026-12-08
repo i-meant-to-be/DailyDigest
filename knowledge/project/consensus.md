@@ -61,16 +61,13 @@ set(SEAL__ADDCARRY_U64_FOUND_EXITCODE 0 CACHE STRING "Manually set exit code for
 
 **스레드 안전성 — 두 층을 나눠서 봐야 한다**
 
-*(1) SEAL 객체 자체* — 안전한 편이다. `SEALContext`는 생성 시점에 파라미터를 검증해 만들어 두고 그 뒤로는 **읽기만 하는 불변 객체**이고, `Evaluator`와 `BatchEncoder`는 컨텍스트를 참조해 연산만 수행할 뿐 자체 가변 상태를 들고 있지 않다. 그래서 **한 번 만든 뒤 여러 스레드에서 동시에 읽는 사용은 안전하다.**
+*(1) 연산에 넘기는 객체* — 공용 컨텍스트와 평가기·인코더를 재사용한다. 확인한 JNI 연산은 암호문·평문·결과 객체를 호출마다 지역 변수로 만들고, 암·복호화기에도 호출별 키를 넘긴다. 공유 객체의 초기화와 각 연산에 전달하는 가변 객체의 공유 여부를 따로 확인해야 한다. [암호화](https://github.com/i-meant-to-be/cau-spd-consensus-fe/blob/d69517ab44a77a0a42ce7c80fbd35ab432c3cf3c/app/src/main/cpp/JNIBridge.cpp#L140-L208), [복호화](https://github.com/i-meant-to-be/cau-spd-consensus-fe/blob/d69517ab44a77a0a42ce7c80fbd35ab432c3cf3c/app/src/main/cpp/JNIBridge.cpp#L220-L268)
 
-*(2) 이 코드가 그 객체를 담아 둔 방식* — **여기가 실제 위험 지점이다.**
+*(2) 네이티브 초기화와 공개 시점* — 앱은 시작 화면에서 `NativeLib.initContext()` 결과를 기다리고, 실패하면 다음 단계로 진행하지 않는다. [앱 초기화 호출부](https://github.com/i-meant-to-be/cau-spd-consensus-fe/blob/d69517ab44a77a0a42ce7c80fbd35ab432c3cf3c/app/src/main/java/com/imeanttobe/consensusapp/ui/splash/SplashViewModel.kt#L47-L68)
 
-- `g_context`, `g_evaluator`, `g_encoder`는 전역 `std::unique_ptr`이고 `initContext()`가 이들을 **재대입**한다
-- 즉 문제는 SEAL 내부가 아니라 **`initContext()`가 포인터를 갈아 끼우는 시점과 다른 스레드가 그 포인터를 읽는 시점 사이의 경합**이다. `unique_ptr` 재대입은 원자적이지 않다
-- 그리고 `initContext()`가 불리기 전에 다른 JNI 함수가 호출되면 널 포인터 역참조로 이어진다
-- 대응은 초기화를 한 번만 보장하는 것이다 — `std::call_once`나 함수 지역 정적 변수(C++11 이후 초기화가 스레드 안전하다)로 감싸면 두 문제가 함께 해결된다
-
-**전역으로 둔 이유는 여전히 타당하다.** 고쳐야 할 것은 "전역이라는 선택"이 아니라 "초기화 시점 보호가 없다는 것"이다.
+- JNI의 `initContext()`는 `g_context`가 있으면 성공을 반환하고, 초기화할 때는 세 전역 `std::unique_ptr`을 차례로 설정한다. 컨텍스트 설정 뒤 평가기나 인코더 생성에 실패하면, 다음 초기화 요청이 일부만 구성된 상태를 성공으로 판단할 수 있다
+- 확인한 키 생성·암복호화·평가 진입점에는 필요한 포인터가 비었으면 실패를 반환하는 검사가 있다. 다만 초기화 호출이 겹치거나 초기화 중 연산이 들어왔을 때 그 검사와 전역 포인터 쓰기를 동기화하는 장치는 없다
+- 초기화를 한 번만 수행하는 공통 경로를 두고, 모든 JNI 진입점에서 초기화 완료를 보장한 뒤 공유 객체를 쓰도록 할 수 있다. 세 객체를 지역에서 모두 생성한 뒤 성공한 묶음만 공개하면 실패 시 미완성 상태가 남는 문제도 피할 수 있다. [JNI 초기화 및 키 생성](https://github.com/i-meant-to-be/cau-spd-consensus-fe/blob/d69517ab44a77a0a42ce7c80fbd35ab432c3cf3c/app/src/main/cpp/JNIBridge.cpp#L31-L77), [평가 진입점](https://github.com/i-meant-to-be/cau-spd-consensus-fe/blob/d69517ab44a77a0a42ce7c80fbd35ab432c3cf3c/app/src/main/cpp/JNIBridge.cpp#L290-L301)
 
 ## [CNS-005] (실무) CI에서 NDK와 AVD를 캐시하고 계측 테스트를 조건부로 실행한 이유는 무엇인가요?
 
@@ -84,9 +81,9 @@ set(SEAL__ADDCARRY_U64_FOUND_EXITCODE 0 CACHE STRING "Manually set exit code for
 - **`BuildConfig`에 구운 문자열은 APK를 디컴파일하면 그대로 보인다.** `API_BASE_URL` 정도면 감수할 만하지만 진짜 비밀 값을 여기 두면 안 된다
 - 대응으로 값을 암호화해 두고 빌드 산출물에서 Kotlin이 아닌 다른 수단(C++ 등)으로 복호화하는 방식이 쓰인다고 들었다
 
-> 위 마지막 항목은 **난독화이지 보안이 아니다.** 복호화 키가 결국 앱 안에 있어야 하므로
-> 시간을 들이면 뚫린다. 클라이언트에 둔 비밀은 공개된 것으로 봐야 한다는 것이 정답이고,
-> 저 방식은 "비용을 올릴 뿐"으로 말해야 한다. SEC-012와 이어진다.
+> 빌드 단계에서만 복호화해 평문을 `BuildConfig`에 넣으면 배포본에 평문이 남는다.
+> 앱에서 복호화해도 키와 복호화 수단을 함께 배포하면 비밀을 보호할 수 없다.
+> 이런 방식은 분석 비용을 높일 수 있으며, 실제 비밀 값은 서버 쪽에 보관해야 한다. SEC-012와 이어진다.
 
 ## [CNS-007] (실무) 빌드 타입이나 flavor 대신 `local.properties` 플래그로 개발 모드를 나눈 이유는 무엇인가요?
 

@@ -4282,6 +4282,62 @@
           "score": 2
         }
       ]
+    },
+    "OS-011": {
+      "subject": "cs/os",
+      "difficulty": "실무",
+      "title": "파일 시스템은 파일 이름을 데이터와 어떻게 연결하고, 앱이 파일을 열어 쓸 때 운영체제는 어떤 정보를 관리하나요?",
+      "answered": false,
+      "status": "unseen",
+      "attempts": 0,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": null,
+      "last_score": null,
+      "gaps": [],
+      "history": []
+    },
+    "CPP-014": {
+      "subject": "lang/c-cpp",
+      "difficulty": "실무",
+      "title": "C++ 생산자·소비자 큐에서 조건 변수와 뮤텍스는 각각 어떤 역할을 하며, 깨어난 스레드는 왜 조건을 다시 확인하나요?",
+      "answered": false,
+      "status": "unseen",
+      "attempts": 0,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": null,
+      "last_score": null,
+      "gaps": [],
+      "history": []
+    },
+    "CPP-015": {
+      "subject": "lang/c-cpp",
+      "difficulty": "실무",
+      "title": "작업을 기다리는 C++ 스레드와 Kotlin 코루틴은 각각 실행 자원을 어떻게 사용하며, Android에서 두 방식을 어떤 기준으로 선택하나요?",
+      "answered": false,
+      "status": "unseen",
+      "attempts": 0,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": null,
+      "last_score": null,
+      "gaps": [],
+      "history": []
+    },
+    "SEC-017": {
+      "subject": "platform/security",
+      "difficulty": "실무",
+      "title": "Android KeyStore와 Java 암호화 API로 토큰을 보호했다면, 키·IV·암호문을 각각 어디에 저장하고 키를 다시 열 수 없는 경우는 어떻게 처리하겠어요?",
+      "answered": false,
+      "status": "unseen",
+      "attempts": 0,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": null,
+      "last_score": null,
+      "gaps": [],
+      "history": []
     }
   }
 }

@@ -2,9 +2,9 @@
 
 갱신: 2026-12-08 · 이 문서는 `node scripts/digest.mjs report`가 생성합니다. 직접 고치지 마세요.
 
-전체 232문항 · 숙지 0 · 불안정 90 · 오답 8 · 미학습 134 · 숙련도 19%
+전체 236문항 · 숙지 0 · 불안정 90 · 오답 8 · 미학습 138 · 숙련도 19%
 
-미학습 134문항의 내역 — 답이 비어 있는 문항 77개, 답은 정리했으나 점검받지 않은 문항 57개
+미학습 138문항의 내역 — 답이 비어 있는 문항 81개, 답은 정리했으나 점검받지 않은 문항 57개
 
 ## 과목별
 
@@ -15,13 +15,13 @@
 | cs/database | 15 | 0 | 0 | 0 | 15 | 0% |
 | cs/design | 9 | 0 | 1 | 0 | 8 | 6% |
 | cs/network | 13 | 0 | 4 | 1 | 8 | 15% |
-| cs/os | 10 | 0 | 6 | 0 | 4 | 30% |
-| lang/c-cpp | 13 | 0 | 1 | 0 | 12 | 4% |
+| cs/os | 11 | 0 | 6 | 0 | 5 | 27% |
+| lang/c-cpp | 15 | 0 | 1 | 0 | 14 | 3% |
 | lang/java-kotlin | 22 | 0 | 7 | 2 | 13 | 16% |
 | platform/android | 35 | 0 | 18 | 0 | 17 | 26% |
 | platform/compose | 25 | 0 | 18 | 0 | 7 | 36% |
 | platform/di | 11 | 0 | 10 | 1 | 0 | 45% |
-| platform/security | 16 | 0 | 13 | 2 | 1 | 41% |
+| platform/security | 17 | 0 | 13 | 2 | 2 | 38% |
 | project/cau-capstone | 6 | 0 | 0 | 0 | 6 | 0% |
 | project/consensus | 9 | 0 | 1 | 0 | 8 | 6% |
 | project/hilit | 11 | 0 | 4 | 0 | 7 | 18% |
@@ -31,7 +31,7 @@
 | 난이도 | 문항 | 숙지 | 불안정 | 오답 | 미학습 | 숙련도 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 기초 | 52 | 0 | 30 | 1 | 21 | 29% |
-| 실무 | 147 | 0 | 58 | 5 | 84 | 20% |
+| 실무 | 151 | 0 | 58 | 5 | 88 | 19% |
 | 심화 | 33 | 0 | 2 | 2 | 29 | 3% |
 
 ## 오답 (8)
@@ -75,13 +75,13 @@
 | cs/database | 15 | 19 | 4 |
 | cs/design | 9 | 13 | 4 |
 | cs/network | 13 | 17 | 4 |
-| cs/os | 10 | 14 | 4 |
-| lang/c-cpp | 13 | 16 | 3 |
+| cs/os | 11 | 15 | 4 |
+| lang/c-cpp | 15 | 18 | 3 |
 | lang/java-kotlin | 22 | 27 | 5 |
 | platform/android | 35 | 35 | 0 |
 | platform/compose | 25 | 25 | 0 |
 | platform/di | 11 | 11 | 0 |
-| platform/security | 16 | 16 | 0 |
+| platform/security | 17 | 17 | 0 |
 | project/cau-capstone | 6 | 13 | 7 |
 | project/consensus | 9 | 15 | 6 |
 | project/hilit | 11 | 20 | 9 |
