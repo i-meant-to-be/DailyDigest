@@ -103,3 +103,7 @@ set(SEAL__ADDCARRY_U64_FOUND_EXITCODE 0 CACHE STRING "Manually set exit code for
 - **암호화 매니저를 따로 뺀 것부터가 모듈로 분리하기 좋은 대상이었다.** 알았다면 최소한 그것만이라도 공용 모듈로 뺐을 것이다
 
 **가장 잘한 것 — 벤치마크로 최적 옵션을 걸러낸 것** (CNS-003 참고)
+
+## [CNS-009] (실무) Consensus 프로젝트에서 외부 C++ 라이브러리를 어떤 방식으로 가져오겠어요?
+
+> (미작성)

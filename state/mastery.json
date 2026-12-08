@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-08",
   "questions": {
     "ALG-001": {
       "subject": "cs/algorithms",
@@ -8,15 +8,15 @@
       "title": "시간 복잡도와 공간 복잡도는 무엇이며 빅오 표기는 무엇을 생략하나요?",
       "answered": false,
       "status": "wrong",
-      "attempts": 2,
+      "attempts": 3,
       "streak": 0,
-      "last_asked": "2026-12-03",
-      "last_graded": "2026-12-03",
+      "last_asked": "2026-12-08",
+      "last_graded": "2026-12-08",
       "last_score": 1,
       "gaps": [
-        "빅오 표기에서 최고차항의 상수 계수를 생략한다는 점을 빠뜨림 — 몰라서 틀림",
-        "회차마다 2배씩 커지는 내부 반복을 등비수열 합(O(n))으로 계산하지 못함 — 몰라서 틀림",
-        "반복문 조건(size <= n)에 따른 최대 배열 크기(O(n))를 O(n^2)로 잘못 계산함 — 몰라서 틀림"
+        "크기가 두 배씩 늘어나는 회차별 쓰기 횟수를 등비수열로 합산하지 못함 — 몰라서 틀림",
+        "배열 크기 상한과 동시에 살아 있는 최대 공간을 잘못 계산함 — 몰라서 틀림",
+        "상수항과 최고차항의 상수 계수를 구분하지 못함 — 알지만 설명하지 못함"
       ],
       "history": [
         {
@@ -25,6 +25,10 @@
         },
         {
           "date": "2026-12-03",
+          "score": 1
+        },
+        {
+          "date": "2026-12-08",
           "score": 1
         }
       ]
@@ -1971,16 +1975,15 @@
       "difficulty": "기초",
       "title": "`Activity`와 `Fragment`의 차이는 무엇인가요?",
       "answered": true,
-      "status": "wrong",
-      "attempts": 3,
+      "status": "shaky",
+      "attempts": 4,
       "streak": 0,
-      "last_asked": "2026-12-04",
-      "last_graded": "2026-12-04",
-      "last_score": 1,
+      "last_asked": "2026-12-08",
+      "last_graded": "2026-12-08",
+      "last_score": 2,
       "gaps": [
-        "같은 창과 탐색 흐름을 공유하는지에 따라 단일 Activity 구성을 판단하지 못함 — 알지만 설명하지 못함",
-        "호스트와 Fragment 생명주기 관리 주체의 역할을 구분하지 못함 — 알지만 설명하지 못함",
-        "Fragment 인스턴스와 뷰의 생명주기를 구분하지 못해 뷰 참조 정리 시점을 잘못 잡음 — 몰라서 틀림"
+        "같은 창과 뒤로 가기 흐름을 단일 Activity를 고르는 근거로 연결하지 못함 — 알지만 설명하지 못함",
+        "Fragment와 뷰의 수명을 구분하지 못해 바인딩 정리 시점을 잘못 잡음 — 몰라서 틀림"
       ],
       "history": [
         {
@@ -1994,6 +1997,10 @@
         {
           "date": "2026-12-04",
           "score": 1
+        },
+        {
+          "date": "2026-12-08",
+          "score": 2
         }
       ]
     },
@@ -2670,14 +2677,22 @@
       "difficulty": "실무",
       "title": "`LazyColumn`에서 키를 지정해야 하는 이유는 무엇인가요?",
       "answered": true,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-12-08",
+      "last_graded": "2026-12-08",
+      "last_score": 2,
+      "gaps": [
+        "기본 위치 키가 앞 삽입 뒤 이전 행 상태를 다른 항목에 연결할 수 있다는 점을 설명하지 못함 — 몰라서 틀림",
+        "안정적인 키로 항목을 식별하는 것과 입력·상태 변화에 따른 재구성을 혼동함 — 몰라서 틀림"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "score": 2
+        }
+      ]
     },
     "CMP-013": {
       "subject": "platform/compose",
@@ -3157,14 +3172,23 @@
       "difficulty": "심화",
       "title": "모바일 앱에서 PKCE가 필요한 이유는 무엇인가요?",
       "answered": false,
-      "status": "unseen",
-      "attempts": 0,
+      "status": "shaky",
+      "attempts": 1,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": null,
-      "last_score": null,
-      "gaps": [],
-      "history": []
+      "last_asked": "2026-12-08",
+      "last_graded": "2026-12-08",
+      "last_score": 2,
+      "gaps": [
+        "배포 앱의 내장 공통 시크릿을 추출할 수 있어 공개 클라이언트로 취급하는 이유를 빠뜨림 — 설명하지 못함",
+        "인가 코드를 발급하는 응답과 코드를 제출하는 토큰 교환 요청을 혼동함 — 몰라서 틀림",
+        "서버가 발급 코드에 챌린지를 연결해 해당 요청의 검증값 소유를 확인한다는 점을 빠뜨림 — 알지만 설명하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "score": 2
+        }
+      ]
     },
     "SEC-006": {
       "subject": "platform/security",
@@ -4215,20 +4239,47 @@
       "difficulty": "실무",
       "title": "힙 메모리를 소유하는 C++ 객체의 복사 생성과 이동 생성은 어떻게 다르며, 이동 후 원본은 어떤 상태여야 하나요?",
       "answered": false,
-      "status": "wrong",
-      "attempts": 1,
+      "status": "shaky",
+      "attempts": 2,
       "streak": 0,
-      "last_asked": null,
-      "last_graded": "2026-12-04",
-      "last_score": 0,
+      "last_asked": "2026-12-08",
+      "last_graded": "2026-12-08",
+      "last_score": 2,
       "gaps": [
-        "복사 생성과 이동 생성에서 버퍼 소유권이 어떻게 달라지는지 모름 — 몰라서 틀림",
-        "이동 생성자의 rvalue 참조와 이동 후 원본의 유효 상태를 모름 — 몰라서 틀림"
+        "복사 생성자와 이동 생성자가 각각 const 왼값 참조와 오른값 참조를 받는 구현을 설명하지 못함 — 몰라서 틀림",
+        "소유권 이전 뒤 원본에서 소유권을 해제하고 유효한 상태를 유지하는 방법을 빠뜨림 — 설명하지 못함"
       ],
       "history": [
         {
           "date": "2026-12-04",
           "score": 0
+        },
+        {
+          "date": "2026-12-08",
+          "score": 2
+        }
+      ]
+    },
+    "CNS-009": {
+      "subject": "project/consensus",
+      "difficulty": "실무",
+      "title": "Consensus 프로젝트에서 외부 C++ 라이브러리를 어떤 방식으로 가져오겠어요?",
+      "answered": false,
+      "status": "shaky",
+      "attempts": 1,
+      "streak": 0,
+      "last_asked": null,
+      "last_graded": "2026-12-08",
+      "last_score": 2,
+      "gaps": [
+        "상위 저장소가 서브모듈의 버전을 커밋으로 고정한다는 점을 모름 — 몰라서 틀림",
+        "FetchContent의 소스 확보 시점과 오프라인 소스 준비를 설명하지 못함 — 몰라서 틀림",
+        "ABI별 바이너리를 포함한 번들 크기와 기기별 다운로드 크기를 구분하지 못함 — 알지만 설명하지 못함"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "score": 2
         }
       ]
     }

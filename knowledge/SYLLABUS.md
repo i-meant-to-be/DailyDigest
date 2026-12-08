@@ -318,7 +318,7 @@
 - [x] `BuildConfig`에 구운 비밀 값의 한계는 무엇인가 — CNS-006
 - [x] 빌드 타입이나 flavor 대신 `local.properties` 플래그로 개발 모드를 나눈 이유는 무엇인가 — CNS-007
 - [x] 이 프로젝트에서 가장 후회하는 결정과 가장 잘한 결정은 무엇인가 — CNS-008
-- [ ] 외부 C++ 라이브러리를 소스째 vendoring하는 것과 submodule·prebuilt·FetchContent는 어떻게 다른가
+- [x] 외부 C++ 라이브러리를 소스째 vendoring하는 것과 submodule·prebuilt·FetchContent는 어떻게 다른가 — CNS-009
 - [ ] JNI 경계에서 값을 바이트 배열로 넘기는 것과 네이티브 핸들을 넘기는 것은 어떻게 다른가
 - [ ] JNI에서 C++ 예외와 배열 참조 해제는 어떻게 다뤄야 하는가
 - [ ] 동형암호 파라미터는 보안 수준과 곱셈 깊이를 어떻게 저울질해 고르는가
